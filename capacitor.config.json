@@ -14,7 +14,8 @@
     "scrollEnabled": true
   },
   "android": {
-    "allowMixedContent": false
+    "allowMixedContent": false,
+    "includePlugins": []
   },
   "plugins": {
     "SplashScreen": {
@@ -32,6 +33,13 @@
     "Keyboard": {
       "resize": "body",
       "resizeOnFullScreen": true
+    },
+    "PushNotifications": {
+      "presentationOptions": [
+        "sound",
+        "banner",
+        "list"
+      ]
     }
   }
 }
